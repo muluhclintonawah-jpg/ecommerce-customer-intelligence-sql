@@ -67,9 +67,27 @@ Revenue is shown in the dataset's monetary units; no currency is specified.
 ## Reproducibility
 The database can be rebuilt from the cleaned CSV using the Python database-building script in the project's Python Analytics folder.
 
+
 ## Author
 Muluh Clinton  
 Data Analyst | E-commerce Analytics
 
 [GitHub](https://github.com/muluhclintonawah-jpg)  
 [Upwork](https://www.upwork.com/freelancers/~0152993132d2e46c29)
+
+## Project Screenshots
+
+### 1. Database Overview
+![Database Overview](Screenshots/01_database_overview.png)
+
+### 2. Monthly Revenue Analysis
+![Monthly Revenue](Screenshots/02_monthly_revenue.png)
+
+### 3. Customer Retention Analysis
+![Customer Retention](Screenshots/03_customer_retention.png)
+
+### 4. Country Performance
+![Country Performance](Screenshots/04_country_performance.png)
+
+### 5. Product Performance
+![Product Performance](Screenshots/05_product_performance.png)
