@@ -1,0 +1,48 @@
+# SQL Business Insights — E-commerce Customer Intelligence
+
+## Project Overview
+This analysis uses SQL and SQLite to investigate historical e-commerce transaction data containing 1,007,913 cleaned sales records.
+
+## Key Performance Indicators
+- Total revenue: 20,476,260.45
+- Total orders: 40,077
+- Average order value: 510.92
+- Identifiable customers: 5,878
+- Repeat customers: 4,255
+- One-time customers: 1,623
+- Repeat customer rate: 72.39%
+
+*Revenue is expressed in the dataset's monetary units. No currency is specified.*
+
+## Business Findings
+
+### 1. Customer Retention
+Repeat customers represent 72.39% of identifiable customers. This indicates substantial repeat purchasing among customers with recorded customer IDs.
+
+### 2. One-time Customer Opportunity
+The remaining 27.61% of identifiable customers made only one recorded purchase. Targeted customer engagement and follow-up campaigns may encourage additional purchases.
+
+### 3. Revenue Concentration
+Customer and country revenue rankings help identify important revenue contributors. These markets and customer relationships should be monitored.
+
+### 4. Product Performance
+Product revenue rankings help identify strong revenue contributors. Revenue should not be interpreted as profit because product cost information is unavailable.
+
+### 5. International Market Performance
+Country-level revenue and order analysis can help identify markets for further commercial investigation and potential growth.
+
+## Methodology
+- Database: SQLite
+- Query language: SQL
+- Table: sales
+- Analysis: revenue, orders, average order value, monthly trends, customer segmentation, repeat purchasing, product performance and country performance.
+- Customer retention calculations exclude transactions without an identifiable Customer ID.
+
+## Limitations
+- Customer IDs are missing for some transactions.
+- Product costs and operating expenses are unavailable.
+- Revenue therefore cannot be treated as profit.
+- Historical findings do not guarantee future performance.
+
+## Conclusion
+The SQL analysis demonstrates how transaction-level data can be transformed into business performance indicators and customer intelligence to support evidence-based commercial decisions.
